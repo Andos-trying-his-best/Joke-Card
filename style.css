@@ -1,0 +1,41 @@
+p{
+    text-align: center;
+    font-family: 'Poppins';
+    font-size: 1rem;
+    font-weight: 400;
+    color: #0d0c22;
+}
+body{
+    padding: 4rem;
+}
+.Content{
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 16rem;
+    border-radius: 1rem;
+    color: #010101;
+    font-weight: 600;
+    font-size: 10rem;
+    background-color: white;
+    padding-block-start: 0.5rem;
+    transition: 0.5s ease,0.5s ease;
+    justify-self: center;
+}
+.Content:hover{
+    transform: translateY(-0.5rem);
+}
+.Content p{
+    font-family: 'Poppins';
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #0d0c22;
+    text-align: left;
+}
+.Content img{
+    max-width: 15rem;
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+}
